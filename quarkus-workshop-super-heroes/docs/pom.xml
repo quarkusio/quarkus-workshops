@@ -53,7 +53,7 @@ the assembled site in CI does; AssemblySmokeIT then checks them all instead of j
         <quarkus.pact.version>1.6.0</quarkus.pact.version>
         <quarkus-langchain4j.version>1.9.2</quarkus-langchain4j.version>
         <compiler-plugin.version>3.15.0</compiler-plugin.version>
-        <surefire-plugin.version>3.5.4</surefire-plugin.version>
+        <surefire-plugin.version>3.7.0</surefire-plugin.version>
         <maven.compiler.release>21</maven.compiler.release>
         <!-- The build date, for the docdate attribute. It is rendered as a plain date, not parsed.
              maven.build.timestamp is not itself visible to resource filtering, so it has to be
